@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Level Quiz</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <h1>🎯 MULTI-LEVEL QUIZ</h1>
+            <p>Test your knowledge across three difficulty levels!</p>
+        </div>
+
+        <div id="level-select-screen">
+            <p style="text-align: center; color: #666; margin: 20px 0; font-size: 16px;">
+                Pass each level with 70% to unlock the next!
+            </p>
+            <div class="level-selection" id="level-cards"></div>
+        </div>
+
+        <div id="quiz-screen" class="quiz-screen">
+            <div style="text-align: center;">
+                <span class="difficulty-badge" id="current-difficulty-badge"></span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+
+            <div class="question-info" id="question-info"></div>
+
+            <div id="timer">
+                Time: <span id="time-display">10:00</span>
+            </div>
+
+            <div id="message"></div>
+
+            <div id="quiz-container"></div>
+
+            <div id="navigation">
+                <button onclick="prevButton()" class="btn btn-prev" id="prevBtn">← Previous</button>
+                <button onclick="nextButton()" class="btn btn-next" id="nextBtn">Next →</button>
+            </div>
+
+            <button onclick="submitQuiz()" class="btn btn-submit" id="submitBtn">Submit Quiz</button>
+            <button onclick="backToLevels()" class="btn btn-back" id="backBtn">← Back to Levels</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
